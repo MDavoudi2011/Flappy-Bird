@@ -1,0 +1,6 @@
+{
+  "name": "Flappy Bird React",
+  "description": "A faithful recreation of the classic Flappy Bird game using React, TypeScript, and Tailwind CSS. Features original physics, pixel-perfect graphics simulation, and responsive design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
